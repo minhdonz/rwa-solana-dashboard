@@ -1,5 +1,5 @@
 {
-  "snapshotTakenAt": "2026-12-12T05:37:03.644Z",
+  "snapshotTakenAt": "2026-12-13T04:09:55.871Z",
   "isSeed": false,
   "assets": {
     "TSLAon": {
@@ -145,16 +145,16 @@
     "SPCX": {
       "symbol": "SPCX",
       "mint": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
-      "holders": 183615,
-      "priceUsd": 144.29849360964255,
-      "marketCapUsd": 15119558.944826754,
-      "volume24hUsd": 16139319.821080271,
-      "dexLiquidityUsd": 3766607.262131183,
+      "holders": 183992,
+      "priceUsd": 144.64593667899726,
+      "marketCapUsd": 15297403.528741056,
+      "volume24hUsd": 3848262.186254575,
+      "dexLiquidityUsd": 3540117.5555495806,
       "lending": [
         {
           "protocol": "Kamino",
           "market": "Backpack Market",
-          "supplyUsd": 944933,
+          "supplyUsd": 944906,
           "borrowUsd": 0,
           "utilization": 0,
           "supplyApy": 0,
@@ -162,28 +162,28 @@
           "maxLtv": 0.3
         }
       ],
-      "lendingSupplyUsd": 944933,
+      "lendingSupplyUsd": 944906,
       "lendingBorrowUsd": 0,
-      "defiTvlUsd": 4711540.2621311825,
+      "defiTvlUsd": 4485023.555549581,
       "slippage": [
         {
           "sizeUsd": 1000,
-          "priceImpactPct": 0.034,
+          "priceImpactPct": 0.054,
           "routable": true
         },
         {
           "sizeUsd": 10000,
-          "priceImpactPct": 0.081,
+          "priceImpactPct": 0.116,
           "routable": true
         },
         {
           "sizeUsd": 100000,
-          "priceImpactPct": 0.31,
+          "priceImpactPct": 0.344,
           "routable": true
         },
         {
           "sizeUsd": 1000000,
-          "priceImpactPct": 5.308,
+          "priceImpactPct": 5.117,
           "routable": true
         }
       ]
@@ -191,69 +191,69 @@
     "SPCXx": {
       "symbol": "SPCXx",
       "mint": "Xs3oZwbHvqis4NYcf4YKWmEia2eC84wSiVrcYcTqpH8",
-      "holders": 71515,
-      "priceUsd": 144.6989644563762,
-      "marketCapUsd": 81026433.86978944,
-      "volume24hUsd": 3151451.1551955286,
-      "dexLiquidityUsd": 2494645.7974959235,
+      "holders": 71129,
+      "priceUsd": 144.65332429850895,
+      "marketCapUsd": 81000853.70848617,
+      "volume24hUsd": 685623.3180944761,
+      "dexLiquidityUsd": 2510012.52344412,
       "lending": [],
       "lendingSupplyUsd": 0,
       "lendingBorrowUsd": 0,
-      "defiTvlUsd": 2494645.7974959235,
+      "defiTvlUsd": 2510012.52344412,
       "slippage": [
         {
           "sizeUsd": 1000,
-          "priceImpactPct": 0,
+          "priceImpactPct": 0.03,
           "routable": true
         },
         {
           "sizeUsd": 10000,
-          "priceImpactPct": 0,
+          "priceImpactPct": 0.105,
           "routable": true
         },
         {
           "sizeUsd": 100000,
-          "priceImpactPct": 0.066,
+          "priceImpactPct": 0.38,
           "routable": true
         },
         {
           "sizeUsd": 1000000,
-          "priceImpactPct": null,
-          "routable": false
+          "priceImpactPct": 26.696,
+          "routable": true
         }
       ]
     },
     "SPACEX": {
       "symbol": "SPACEX",
       "mint": "PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh",
-      "holders": 9299,
-      "priceUsd": 119.98236791316417,
-      "marketCapUsd": 4395201.8578699725,
-      "volume24hUsd": 14441.807283912722,
-      "dexLiquidityUsd": 100811.01771287365,
+      "holders": 9298,
+      "priceUsd": 120.12816957511973,
+      "marketCapUsd": 4400542.873776337,
+      "volume24hUsd": 1332.258068081883,
+      "dexLiquidityUsd": 100899.65720061651,
       "lending": [],
       "lendingSupplyUsd": 0,
       "lendingBorrowUsd": 0,
-      "defiTvlUsd": 100811.01771287365,
+      "defiTvlUsd": 100899.65720061651,
       "slippage": [
         {
           "sizeUsd": 1000,
-          "priceImpactPct": 2.177,
+          "priceImpactPct": 2.07,
           "routable": true
         },
         {
           "sizeUsd": 10000,
-          "priceImpactPct": 2.982,
+          "priceImpactPct": 2.948,
           "routable": true
         },
         {
           "sizeUsd": 100000,
-          "priceImpactPct": 9.118,
+          "priceImpactPct": 9.068,
           "routable": true
         },
         {
           "sizeUsd": 1000000,
-          "priceImpactPct": 97.283,
+          "priceImpactPct": 97.285,
           "routable": true
         }
       ]
@@ -261,16 +261,16 @@
     "NVDAx": {
       "symbol": "NVDAx",
       "mint": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
-      "holders": 238604,
-      "priceUsd": 127.64247092540423,
-      "marketCapUsd": 83666211.9326879,
-      "volume24hUsd": 7992183.604794728,
-      "dexLiquidityUsd": 2386943.544828904,
+      "holders": 238432,
+      "priceUsd": 127.86767770296733,
+      "marketCapUsd": 83813810.4926022,
+      "volume24hUsd": 2665711.5412039906,
+      "dexLiquidityUsd": 2443838.6446476164,
       "lending": [
         {
           "protocol": "Kamino",
           "market": "Sentora xStocks Market",
-          "supplyUsd": 2374681,
+          "supplyUsd": 2374692,
           "borrowUsd": 0,
           "utilization": 0,
           "supplyApy": 0,
@@ -280,7 +280,7 @@
         {
           "protocol": "Kamino",
           "market": "xStocks Market",
-          "supplyUsd": 1448989,
+          "supplyUsd": 1446415,
           "borrowUsd": 345,
           "utilization": 0.02,
           "supplyApy": 0,
@@ -288,28 +288,28 @@
           "maxLtv": 0.55
         }
       ],
-      "lendingSupplyUsd": 3823670,
+      "lendingSupplyUsd": 3821107,
       "lendingBorrowUsd": 345,
-      "defiTvlUsd": 6210613.544828904,
+      "defiTvlUsd": 6264945.644647617,
       "slippage": [
         {
           "sizeUsd": 1000,
-          "priceImpactPct": 0,
+          "priceImpactPct": 0.158,
           "routable": true
         },
         {
           "sizeUsd": 10000,
-          "priceImpactPct": 0.009,
+          "priceImpactPct": 0.195,
           "routable": true
         },
         {
           "sizeUsd": 100000,
-          "priceImpactPct": 0.313,
+          "priceImpactPct": 0.491,
           "routable": true
         },
         {
           "sizeUsd": 1000000,
-          "priceImpactPct": 33.296,
+          "priceImpactPct": 34.001,
           "routable": true
         }
       ]
@@ -317,15 +317,15 @@
     "NVDAon": {
       "symbol": "NVDAon",
       "mint": "gEGtLTPNQ7jcg25zTetkbmF7teoDLcrfTnQfmn2ondo",
-      "holders": 2501,
-      "priceUsd": 127.96361149352435,
-      "marketCapUsd": 928020.0875938976,
-      "volume24hUsd": 3357.9681149894936,
-      "dexLiquidityUsd": 2442.543557667287,
+      "holders": 2502,
+      "priceUsd": 128.15474420137582,
+      "marketCapUsd": 929337.0837778469,
+      "volume24hUsd": 237.7746145359565,
+      "dexLiquidityUsd": 2442.5435576672867,
       "lending": [],
       "lendingSupplyUsd": 0,
       "lendingBorrowUsd": 0,
-      "defiTvlUsd": 2442.543557667287,
+      "defiTvlUsd": 2442.5435576672867,
       "slippage": [
         {
           "sizeUsd": 1000,
